@@ -1,0 +1,1 @@
+/bin/g++ -DQT_QML_DEBUG -g -Wl,--dependency-file=CMakeFiles/TP8.dir/link.d CMakeFiles/TP8.dir/TP8_autogen/mocs_compilation.cpp.o CMakeFiles/TP8.dir/calculatrice.cpp.o CMakeFiles/TP8.dir/calcul.cpp.o -o TP8
